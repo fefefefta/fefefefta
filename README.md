@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting) · ⬆️ 1134 · 💬 527
-- [The matrix multiplication exponent is nine fourths [pdf]](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf) · ⬆️ 1070 · 💬 613
-- [Claude sabotaging ML research tasks?](https://twitter.com/RealAstropulse/status/2126119408997466389) · ⬆️ 754 · 💬 328
-- [Group chat where your AI talks behind your back](https://construct22.com/) · ⬆️ 724 · 💬 291
-- [The New York Times warns photographers not to update Photoshop over AI features](https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features) · ⬆️ 685 · 💬 547
+- [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting) · ⬆️ 1145 · 💬 540
+- [The matrix multiplication exponent is nine fourths [pdf]](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf) · ⬆️ 1072 · 💬 613
+- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · ⬆️ 864 · 💬 310
+- [Claude sabotaging ML research tasks?](https://twitter.com/RealAstropulse/status/2126119408997466389) · ⬆️ 782 · 💬 334
+- [Group chat where your AI talks behind your back](https://construct22.com/) · ⬆️ 729 · 💬 294
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-11-28 16:49 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-11-28 22:45 UTC</sub>
 
 <!--DIGEST:END-->
 
