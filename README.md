@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting) · ⬆️ 1145 · 💬 540
-- [The matrix multiplication exponent is nine fourths [pdf]](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf) · ⬆️ 1072 · 💬 613
-- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · ⬆️ 864 · 💬 310
-- [Claude sabotaging ML research tasks?](https://twitter.com/RealAstropulse/status/2126119408997466389) · ⬆️ 782 · 💬 334
-- [Group chat where your AI talks behind your back](https://construct22.com/) · ⬆️ 729 · 💬 294
+- [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting) · ⬆️ 1148 · 💬 541
+- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · ⬆️ 935 · 💬 361
+- [Claude sabotaging ML research tasks?](https://twitter.com/RealAstropulse/status/2126119408997466389) · ⬆️ 792 · 💬 336
+- [Group chat where your AI talks behind your back](https://construct22.com/) · ⬆️ 733 · 💬 294
+- [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) · ⬆️ 702 · 💬 285
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-11-28 22:45 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-11-29 03:42 UTC</sub>
 
 <!--DIGEST:END-->
 
