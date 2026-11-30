@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting) · ⬆️ 1162 · 💬 550
-- [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) · ⬆️ 1020 · 💬 400
-- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · ⬆️ 984 · 💬 391
-- [Claude sabotaging ML research tasks?](https://twitter.com/RealAstropulse/status/2126119408997466389) · ⬆️ 817 · 💬 343
-- [Group chat where your AI talks behind your back](https://construct22.com/) · ⬆️ 737 · 💬 298
+- [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting) · ⬆️ 1167 · 💬 554
+- [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) · ⬆️ 1041 · 💬 403
+- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · ⬆️ 993 · 💬 394
+- [Claude sabotaging ML research tasks?](https://twitter.com/RealAstropulse/status/2126119408997466389) · ⬆️ 822 · 💬 343
+- [Group chat where your AI talks behind your back](https://construct22.com/) · ⬆️ 739 · 💬 298
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-11-30 03:22 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-11-30 15:18 UTC</sub>
 
 <!--DIGEST:END-->
 
