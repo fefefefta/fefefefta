@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) · ⬆️ 1053 · 💬 353
-- [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) · ⬆️ 1051 · 💬 404
-- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · ⬆️ 997 · 💬 398
-- [Claude sabotaging ML research tasks?](https://twitter.com/RealAstropulse/status/2126119408997466389) · ⬆️ 831 · 💬 344
-- [Michael Nielsen took down his book on neural nets](https://neuralnetworksanddeeplearning.com/) · ⬆️ 683 · 💬 546
+- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) · ⬆️ 1152 · 💬 470
+- [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) · ⬆️ 1099 · 💬 373
+- [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) · ⬆️ 1054 · 💬 404
+- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · ⬆️ 998 · 💬 398
+- [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) · ⬆️ 801 · 💬 436
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-01 06:47 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-02 04:22 UTC</sub>
 
 <!--DIGEST:END-->
 
