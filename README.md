@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) · ⬆️ 1818 · 💬 714
-- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) · ⬆️ 990 · 💬 231
-- [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) · ⬆️ 931 · 💬 251
-- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) · ⬆️ 870 · 💬 559
-- [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) · ⬆️ 813 · 💬 440
+- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) · ⬆️ 1824 · 💬 717
+- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) · ⬆️ 992 · 💬 232
+- [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) · ⬆️ 961 · 💬 264
+- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) · ⬆️ 874 · 💬 560
+- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) · ⬆️ 827 · 💬 434
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-04 14:43 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-04 22:28 UTC</sub>
 
 <!--DIGEST:END-->
 
