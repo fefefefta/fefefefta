@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) · ⬆️ 1783 · 💬 699
-- [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) · ⬆️ 1112 · 💬 374
-- [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) · ⬆️ 809 · 💬 439
-- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) · ⬆️ 667 · 💬 322
-- [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864) · ⬆️ 648 · 💬 637
+- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) · ⬆️ 1815 · 💬 714
+- [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) · ⬆️ 1118 · 💬 376
+- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) · ⬆️ 988 · 💬 228
+- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) · ⬆️ 861 · 💬 557
+- [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) · ⬆️ 847 · 💬 211
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-03 04:55 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-04 05:53 UTC</sub>
 
 <!--DIGEST:END-->
 
