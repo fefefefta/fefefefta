@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · ⬆️ 1124 · 💬 751
-- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) · ⬆️ 1003 · 💬 238
-- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) · ⬆️ 987 · 💬 674
-- [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) · ⬆️ 981 · 💬 270
-- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) · ⬆️ 881 · 💬 568
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · ⬆️ 1209 · 💬 806
+- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) · ⬆️ 1005 · 💬 238
+- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) · ⬆️ 993 · 💬 675
+- [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) · ⬆️ 982 · 💬 270
+- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) · ⬆️ 883 · 💬 568
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-06 11:48 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-06 20:25 UTC</sub>
 
 <!--DIGEST:END-->
 
