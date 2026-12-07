@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · ⬆️ 1209 · 💬 806
-- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) · ⬆️ 1005 · 💬 238
-- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) · ⬆️ 993 · 💬 675
-- [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) · ⬆️ 982 · 💬 270
-- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) · ⬆️ 883 · 💬 568
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · ⬆️ 1221 · 💬 816
+- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) · ⬆️ 995 · 💬 677
+- [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) · ⬆️ 984 · 💬 271
+- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) · ⬆️ 877 · 💬 494
+- [How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) · ⬆️ 824 · 💬 628
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-06 20:25 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-07 02:29 UTC</sub>
 
 <!--DIGEST:END-->
 
