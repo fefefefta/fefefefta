@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · ⬆️ 1221 · 💬 816
-- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) · ⬆️ 995 · 💬 677
-- [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) · ⬆️ 984 · 💬 271
-- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) · ⬆️ 877 · 💬 494
-- [How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) · ⬆️ 824 · 💬 628
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · ⬆️ 1235 · 💬 827
+- [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) · ⬆️ 1009 · 💬 321
+- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) · ⬆️ 998 · 💬 679
+- [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) · ⬆️ 984 · 💬 272
+- [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) · ⬆️ 940 · 💬 327
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-07 02:29 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-07 13:11 UTC</sub>
 
 <!--DIGEST:END-->
 
