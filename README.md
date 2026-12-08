@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · ⬆️ 1249 · 💬 831
-- [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) · ⬆️ 1100 · 💬 349
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · ⬆️ 1251 · 💬 832
+- [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) · ⬆️ 1122 · 💬 351
 - [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) · ⬆️ 1004 · 💬 680
-- [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) · ⬆️ 972 · 💬 340
-- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) · ⬆️ 815 · 💬 432
+- [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) · ⬆️ 976 · 💬 342
+- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) · ⬆️ 815 · 💬 433
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-08 02:56 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-08 14:16 UTC</sub>
 
 <!--DIGEST:END-->
 
