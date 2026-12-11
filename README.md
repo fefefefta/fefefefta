@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) · ⬆️ 1306 · 💬 591
-- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) · ⬆️ 1101 · 💬 676
-- [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944) · ⬆️ 833 · 💬 770
-- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) · ⬆️ 625 · 💬 198
-- [Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495) · ⬆️ 601 · 💬 165
+- [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) · ⬆️ 1309 · 💬 591
+- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) · ⬆️ 1108 · 💬 677
+- [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944) · ⬆️ 843 · 💬 784
+- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) · ⬆️ 630 · 💬 201
+- [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) · ⬆️ 600 · 💬 199
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-10 19:35 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-11 10:11 UTC</sub>
 
 <!--DIGEST:END-->
 
