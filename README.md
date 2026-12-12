@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) · ⬆️ 1309 · 💬 591
-- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) · ⬆️ 1108 · 💬 677
-- [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944) · ⬆️ 843 · 💬 784
-- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) · ⬆️ 630 · 💬 201
-- [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) · ⬆️ 600 · 💬 199
+- [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) · ⬆️ 1853 · 💬 903
+- [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) · ⬆️ 1314 · 💬 593
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) · ⬆️ 1179 · 💬 673
+- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) · ⬆️ 1111 · 💬 679
+- [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) · ⬆️ 1102 · 💬 195
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-11 10:11 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-12 03:18 UTC</sub>
 
 <!--DIGEST:END-->
 
