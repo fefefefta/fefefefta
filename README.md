@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) · ⬆️ 1853 · 💬 903
-- [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) · ⬆️ 1314 · 💬 593
-- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) · ⬆️ 1179 · 💬 673
-- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) · ⬆️ 1111 · 💬 679
-- [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) · ⬆️ 1102 · 💬 195
+- [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) · ⬆️ 2059 · 💬 998
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) · ⬆️ 1699 · 💬 949
+- [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) · ⬆️ 1134 · 💬 199
+- [OpenFace – A permanent archive for open-source AI models](https://openface.co/) · ⬆️ 975 · 💬 185
+- [US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241) · ⬆️ 964 · 💬 498
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-12 03:18 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-12 19:33 UTC</sub>
 
 <!--DIGEST:END-->
 
