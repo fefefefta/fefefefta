@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) · ⬆️ 2083 · 💬 1006
-- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) · ⬆️ 1725 · 💬 972
-- [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) · ⬆️ 1150 · 💬 200
-- [OpenFace – A permanent archive for open-source AI models](https://openface.co/) · ⬆️ 991 · 💬 183
-- [US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241) · ⬆️ 975 · 💬 500
+- [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) · ⬆️ 2093 · 💬 1012
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) · ⬆️ 1743 · 💬 995
+- [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) · ⬆️ 1160 · 💬 201
+- [OpenFace – A permanent archive for open-source AI models](https://openface.co/) · ⬆️ 1000 · 💬 183
+- [US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241) · ⬆️ 980 · 💬 506
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-13 08:32 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-14 00:49 UTC</sub>
 
 <!--DIGEST:END-->
 
