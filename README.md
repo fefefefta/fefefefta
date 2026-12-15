@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) · ⬆️ 2097 · 💬 1015
-- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) · ⬆️ 1767 · 💬 1001
-- [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) · ⬆️ 1162 · 💬 203
-- [OpenFace – A permanent archive for open-source AI models](https://openface.co/) · ⬆️ 1004 · 💬 184
-- [US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241) · ⬆️ 983 · 💬 509
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) · ⬆️ 1773 · 💬 1008
+- [Skydive](https://openai.com/index/meet-skydive/) · ⬆️ 1490 · 💬 1257
+- [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) · ⬆️ 785 · 💬 219
+- [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/) · ⬆️ 701 · 💬 260
+- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · ⬆️ 698 · 💬 316
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-14 15:35 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-15 12:38 UTC</sub>
 
 <!--DIGEST:END-->
 
