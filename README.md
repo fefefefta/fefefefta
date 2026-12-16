@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Skydive](https://openai.com/index/meet-skydive/) · ⬆️ 1686 · 💬 1468
-- [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) · ⬆️ 1100 · 💬 362
-- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) · ⬆️ 1057 · 💬 403
-- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · ⬆️ 934 · 💬 452
-- [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/) · ⬆️ 704 · 💬 269
+- [Skydive](https://openai.com/index/meet-skydive/) · ⬆️ 1688 · 💬 1476
+- [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) · ⬆️ 1161 · 💬 393
+- [openpilot 1.0](https://blog.comma.ai/openpilot1.0/) · ⬆️ 1095 · 💬 429
+- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · ⬆️ 942 · 💬 453
+- [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747) · ⬆️ 676 · 💬 767
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-16 17:55 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-16 23:59 UTC</sub>
 
 <!--DIGEST:END-->
 
