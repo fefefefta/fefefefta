@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) · ⬆️ 1773 · 💬 1008
-- [Skydive](https://openai.com/index/meet-skydive/) · ⬆️ 1490 · 💬 1257
-- [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) · ⬆️ 785 · 💬 219
-- [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/) · ⬆️ 701 · 💬 260
-- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · ⬆️ 698 · 💬 316
+- [Skydive](https://openai.com/index/meet-skydive/) · ⬆️ 1672 · 💬 1445
+- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · ⬆️ 914 · 💬 435
+- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) · ⬆️ 748 · 💬 285
+- [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/) · ⬆️ 703 · 💬 268
+- [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747) · ⬆️ 670 · 💬 751
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-15 12:38 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-16 06:31 UTC</sub>
 
 <!--DIGEST:END-->
 
