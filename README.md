@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Skydive](https://openai.com/index/meet-skydive/) · ⬆️ 1689 · 💬 1476
-- [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814) · ⬆️ 1307 · 💬 591
-- [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) · ⬆️ 1179 · 💬 398
-- [openpilot 1.0](https://blog.comma.ai/openpilot1.0/) · ⬆️ 1108 · 💬 435
-- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · ⬆️ 944 · 💬 454
+- [Skydive](https://openai.com/index/meet-skydive/) · ⬆️ 1693 · 💬 1477
+- [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814) · ⬆️ 1626 · 💬 733
+- [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) · ⬆️ 1195 · 💬 400
+- [openpilot 1.0](https://blog.comma.ai/openpilot1.0/) · ⬆️ 1110 · 💬 438
+- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · ⬆️ 944 · 💬 455
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-17 05:44 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-17 12:55 UTC</sub>
 
 <!--DIGEST:END-->
 
