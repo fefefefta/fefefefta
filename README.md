@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [I don't want your Claude output](https://news.ycombinator.com/item?id=50927814) · ⬆️ 1830 · 💬 805
-- [Skydive](https://openai.com/index/meet-skydive/) · ⬆️ 1698 · 💬 1477
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · ⬆️ 1290 · 💬 330
-- [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) · ⬆️ 1229 · 💬 409
-- [openpilot 1.0](https://blog.comma.ai/openpilot1.0/) · ⬆️ 1126 · 💬 445
+- [I don't want your Claude output](https://news.ycombinator.com/item?id=50927814) · ⬆️ 1856 · 💬 825
+- [Skydive](https://openai.com/index/meet-skydive/) · ⬆️ 1699 · 💬 1478
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · ⬆️ 1523 · 💬 365
+- [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) · ⬆️ 1233 · 💬 409
+- [openpilot 1.0](https://blog.comma.ai/openpilot1.0/) · ⬆️ 1127 · 💬 448
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-18 08:14 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-18 14:59 UTC</sub>
 
 <!--DIGEST:END-->
 
