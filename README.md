@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [I don't want your Claude output](https://news.ycombinator.com/item?id=50927814) · ⬆️ 1888 · 💬 834
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · ⬆️ 1643 · 💬 388
+- [I don't want your Claude output](https://news.ycombinator.com/item?id=50927814) · ⬆️ 1891 · 💬 836
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · ⬆️ 1649 · 💬 390
 - [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) · ⬆️ 1237 · 💬 409
 - [openpilot 1.0](https://blog.comma.ai/openpilot1.0/) · ⬆️ 1128 · 💬 453
-- [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) · ⬆️ 1018 · 💬 606
+- [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) · ⬆️ 1023 · 💬 611
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-18 23:39 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-19 05:02 UTC</sub>
 
 <!--DIGEST:END-->
 
