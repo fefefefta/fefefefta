@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) · ⬆️ 2628 · 💬 882
-- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) · ⬆️ 1996 · 💬 475
-- [I don't want your Claude output](https://news.ycombinator.com/item?id=50927814) · ⬆️ 1905 · 💬 846
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · ⬆️ 1688 · 💬 396
-- [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) · ⬆️ 1035 · 💬 627
+- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) · ⬆️ 2802 · 💬 921
+- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) · ⬆️ 2056 · 💬 489
+- [I don't want your Claude output](https://news.ycombinator.com/item?id=50927814) · ⬆️ 1910 · 💬 849
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · ⬆️ 1689 · 💬 396
+- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) · ⬆️ 1175 · 💬 480
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-20 14:27 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-20 19:17 UTC</sub>
 
 <!--DIGEST:END-->
 
