@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) · ⬆️ 2935 · 💬 965
-- ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) · ⬆️ 2624 · 💬 717
-- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) · ⬆️ 2153 · 💬 534
-- [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) · ⬆️ 1771 · 💬 909
-- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) · ⬆️ 1653 · 💬 654
+- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) · ⬆️ 2937 · 💬 967
+- [“I can't give you that tokenizer”](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) · ⬆️ 2803 · 💬 766
+- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) · ⬆️ 2154 · 💬 534
+- [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) · ⬆️ 1780 · 💬 914
+- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · ⬆️ 1657 · 💬 503
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-22 16:41 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-22 21:55 UTC</sub>
 
 <!--DIGEST:END-->
 
