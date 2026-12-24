@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [“I can't give you that tokenizer”](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) · ⬆️ 2901 · 💬 803
+- [“I can't give you that tokenizer”](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) · ⬆️ 2902 · 💬 804
 - [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) · ⬆️ 1793 · 💬 923
-- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · ⬆️ 1755 · 💬 523
-- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) · ⬆️ 1660 · 💬 656
-- [Tell HN: Claude is stopping my everything](https://news.ycombinator.com/item?id=51019938) · ⬆️ 1605 · 💬 724
+- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · ⬆️ 1757 · 💬 523
+- [Tell HN: Claude is stopping my everything](https://news.ycombinator.com/item?id=51019938) · ⬆️ 1622 · 💬 730
+- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) · ⬆️ 1582 · 💬 333
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-24 10:12 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-24 17:14 UTC</sub>
 
 <!--DIGEST:END-->
 
