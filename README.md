@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [“I can't give you that tokenizer”](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) · ⬆️ 2891 · 💬 800
-- [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) · ⬆️ 1790 · 💬 921
-- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · ⬆️ 1738 · 💬 520
-- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) · ⬆️ 1658 · 💬 656
-- [Tell HN: Claude is stopping my everything](https://news.ycombinator.com/item?id=51019938) · ⬆️ 1562 · 💬 696
+- [“I can't give you that tokenizer”](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) · ⬆️ 2896 · 💬 801
+- [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) · ⬆️ 1792 · 💬 921
+- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · ⬆️ 1742 · 💬 522
+- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) · ⬆️ 1659 · 💬 656
+- [Tell HN: Claude is stopping my everything](https://news.ycombinator.com/item?id=51019938) · ⬆️ 1586 · 💬 711
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-23 21:54 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-24 02:33 UTC</sub>
 
 <!--DIGEST:END-->
 
