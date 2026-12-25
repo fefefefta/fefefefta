@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [“I can't give you that tokenizer”](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) · ⬆️ 2906 · 💬 812
-- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · ⬆️ 1760 · 💬 523
-- [Tell HN: Claude is stopping my everything](https://news.ycombinator.com/item?id=51019938) · ⬆️ 1631 · 💬 737
-- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) · ⬆️ 1583 · 💬 334
-- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) · ⬆️ 1391 · 💬 557
+- [“I can't give you that tokenizer”](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) · ⬆️ 2911 · 💬 812
+- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · ⬆️ 1763 · 💬 524
+- [Tell HN: Claude is stopping my everything](https://news.ycombinator.com/item?id=51019938) · ⬆️ 1639 · 💬 737
+- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) · ⬆️ 1587 · 💬 335
+- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) · ⬆️ 1582 · 💬 545
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-25 02:30 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-25 10:22 UTC</sub>
 
 <!--DIGEST:END-->
 
