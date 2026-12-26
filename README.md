@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) · ⬆️ 1899 · 💬 683
-- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · ⬆️ 1767 · 💬 524
-- [Tell HN: Claude is stopping my everything](https://news.ycombinator.com/item?id=51019938) · ⬆️ 1644 · 💬 741
+- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) · ⬆️ 1931 · 💬 699
+- [Tell HN: Claude is stopping my everything](https://news.ycombinator.com/item?id=51019938) · ⬆️ 1645 · 💬 742
 - [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) · ⬆️ 1592 · 💬 335
-- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) · ⬆️ 1409 · 💬 559
+- [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) · ⬆️ 1273 · 💬 749
+- [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) · ⬆️ 839 · 💬 116
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-26 02:56 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-26 09:49 UTC</sub>
 
 <!--DIGEST:END-->
 
