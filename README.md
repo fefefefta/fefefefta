@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) · ⬆️ 1986 · 💬 713
-- [Tell HN: Claude is stopping my everything](https://news.ycombinator.com/item?id=51019938) · ⬆️ 1647 · 💬 743
-- [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) · ⬆️ 1278 · 💬 750
+- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) · ⬆️ 1995 · 💬 722
+- [Tell HN: Claude is stopping my everything](https://news.ycombinator.com/item?id=51019938) · ⬆️ 1647 · 💬 745
+- [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) · ⬆️ 1281 · 💬 755
 - [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) · ⬆️ 839 · 💬 116
-- [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention) · ⬆️ 670 · 💬 285
+- [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/) · ⬆️ 659 · 💬 288
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-26 16:18 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-26 20:49 UTC</sub>
 
 <!--DIGEST:END-->
 
