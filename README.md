@@ -17,12 +17,12 @@
 ### 📰 Hot AI stories on Hacker News
 
 - [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) · ⬆️ 1285 · 💬 758
-- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) · ⬆️ 1166 · 💬 463
-- [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/) · ⬆️ 660 · 💬 289
-- [If using Opus 5.6, check your projects and skills with a different provider](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) · ⬆️ 622 · 💬 322
-- [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus) · ⬆️ 571 · 💬 212
+- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) · ⬆️ 1179 · 💬 467
+- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) · ⬆️ 774 · 💬 214
+- [If using Opus 5.6, check your projects and skills with a different provider](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) · ⬆️ 626 · 💬 331
+- [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) · ⬆️ 541 · 💬 266
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-27 23:47 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-28 06:14 UTC</sub>
 
 <!--DIGEST:END-->
 
