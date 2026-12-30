@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) · ⬆️ 3072 · 💬 810
-- [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) · ⬆️ 2047 · 💬 592
-- [Time to DeClaude](https://de-claude.net/) · ⬆️ 2026 · 💬 518
-- [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) · ⬆️ 1566 · 💬 784
-- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) · ⬆️ 1206 · 💬 476
+- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) · ⬆️ 3077 · 💬 810
+- [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) · ⬆️ 2056 · 💬 593
+- [Time to DeClaude](https://de-claude.net/) · ⬆️ 2042 · 💬 521
+- [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) · ⬆️ 1685 · 💬 849
+- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) · ⬆️ 1207 · 💬 476
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-30 03:29 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-30 11:49 UTC</sub>
 
 <!--DIGEST:END-->
 
