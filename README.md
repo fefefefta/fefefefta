@@ -16,13 +16,13 @@
 
 ### 📰 Hot AI stories on Hacker News
 
-- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) · ⬆️ 3083 · 💬 811
-- [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) · ⬆️ 2065 · 💬 594
-- [Time to DeClaude](https://de-claude.net/) · ⬆️ 2059 · 💬 523
-- [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) · ⬆️ 1738 · 💬 860
-- [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) · ⬆️ 1264 · 💬 538
+- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) · ⬆️ 3087 · 💬 813
+- [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) · ⬆️ 2068 · 💬 594
+- [Time to DeClaude](https://de-claude.net/) · ⬆️ 2066 · 💬 524
+- [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) · ⬆️ 1759 · 💬 870
+- [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) · ⬆️ 1362 · 💬 578
 
-<sub>🕐 Auto-updated hourly · last refresh: 2026-12-30 19:27 UTC</sub>
+<sub>🕐 Auto-updated hourly · last refresh: 2026-12-31 01:00 UTC</sub>
 
 <!--DIGEST:END-->
 
